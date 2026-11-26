@@ -2,6 +2,14 @@
   "expo": {
     "name": "Harvest",
     "slug": "harvest",
-    "version": "1.0.0"
+    "version": "1.0.0",
+    "scheme": "harvest",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#f7f5ef",
+    "plugins": ["expo-router"],
+    "experiments": {
+      "typedRoutes": false
+    }
   }
 }
